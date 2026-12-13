@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "MovieManagementSystem\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "MovieManagementSystem\\lib\\mssql-jdbc-12.6.5.jre11.jar"
+    ]
+}
